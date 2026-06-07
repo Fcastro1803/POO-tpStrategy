@@ -1,4 +1,4 @@
-package org.example;
+package org.example.ejer1;
 
 // Clase básica para los artículos de informática
 public class Producto {

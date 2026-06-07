@@ -1,5 +1,9 @@
 package org.example;
 
+import org.example.ejer1.CarritoDeCompras;
+import org.example.ejer1.ColectivosSurStrategy;
+import org.example.ejer1.CorreoArgentinoStrategy;
+import org.example.ejer1.Producto;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;

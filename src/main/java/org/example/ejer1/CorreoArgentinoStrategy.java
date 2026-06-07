@@ -1,4 +1,4 @@
-package org.example;
+package org.example.ejer1;
 
 public class CorreoArgentinoStrategy implements FormaEnvioStrategy {
     @Override

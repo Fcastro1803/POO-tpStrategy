@@ -1,4 +1,4 @@
-package org.example;
+package org.example.ejer1;
 
 import java.util.ArrayList;
 import java.util.List;
